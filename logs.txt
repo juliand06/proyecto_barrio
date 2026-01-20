@@ -1,0 +1,17 @@
+[14:53:17] ADMIN: Creado usuario ID 2
+[14:53:23] ADMIN: Creado usuario ID 3
+[14:55:11] ADMIN: Creado usuario ID 4
+[15:17:19] ADMIN: Nueva herramienta pala
+[15:19:32] ADMIN: Creado usuario ID 5
+[15:32:42] ADMIN: Nueva herramienta pala
+[15:45:24] ADMIN: Creado usuario ID 6
+[15:57:38] admin: Agregó herramienta 'cama' (ID: 3)
+[16:19:52] ADMIN: herramienta eliminada pala
+[16:20:13] ADMIN: herramienta eliminada pala
+[16:30:40] ADMIN: herramienta eliminada pala
+[16:33:12] ADMIN: herramienta eliminada pala
+[16:55:34] ADMIN: Creado usuario ID 2
+[16:56:29] solicitud: juan solicitó pala 
+[16:56:51] ADMIN: Aprobó préstamo ID 1 a juan sebastian
+[17:00:46] solicitud: juan solicitó pala 
+[17:01:06] ADMIN: Aprobó préstamo ID 2 a juan sebastian

@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nombre": "pala ",
+    "cantidad_disponible": 460,
+    "cantidad_total": 500,
+    "estado": "activa"
+  },
+  {
+    "id": 3,
+    "nombre": "cama",
+    "cantidad_total": 12,
+    "cantidad_disponible": 12,
+    "categoria_herramienta": "casa",
+    "estado": "activa"
+  }
+]

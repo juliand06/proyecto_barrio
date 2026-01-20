@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "id_usuario": 2,
+    "nombre_usuario": "juan sebastian",
+    "id_herramienta": 1,
+    "nombre_herramienta": "pala ",
+    "cantidad": 20,
+    "fecha_inicio": "2026-01-20",
+    "fecha_devolucion_estimada": "2026-01-27",
+    "estado": "activo",
+    "observaciones": "para trabajar"
+  },
+  {
+    "id": 2,
+    "id_usuario": 2,
+    "nombre_usuario": "juan sebastian",
+    "id_herramienta": 1,
+    "nombre_herramienta": "pala ",
+    "cantidad": 20,
+    "fecha_inicio": "2026-01-20",
+    "fecha_devolucion_estimada": "2026-01-24",
+    "estado": "activo",
+    "observaciones": "monda"
+  }
+]

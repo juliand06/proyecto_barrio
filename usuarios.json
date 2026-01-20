@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nombres": "Admin",
+    "apellidos": "Principal",
+    "tipo_usuario": "administrador",
+    "cedula": 123
+  },
+  {
+    "id": 2,
+    "nombres": "juan",
+    "apellidos": "sebastian",
+    "tipo_usuario": "residente",
+    "cedula": 321
+  }
+]
